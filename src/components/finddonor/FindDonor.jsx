@@ -73,6 +73,14 @@ function FindDonor() {
 						const addr = d.address || d.location || d.city || ''
 						const contact = d.contactno || d.phone || d.contact || d.mobile || ''
 						return (
+							<>
+							<div className="result-row">
+								<div className="cell name"><b>Name</b></div>
+								<div className="cell bg"><b>Blood Group</b></div>
+								<div className="cell addr"><b>Address</b></div>
+								<div className="cell contact"><b>Phone no.</b></div>
+								<div className="cell action"><b>Action</b></div>
+							</div>
 							<div className="result-row" key={idx}>
 								<div className="cell name">{name}</div>
 								<div className="cell bg">{bg}</div>
@@ -82,6 +90,7 @@ function FindDonor() {
 									<button className="small-btn" onClick={() => handleRequest({ name, contact })}>Request</button>
 								</div>
 							</div>
+							</>
 						)
 					})
 				)}

@@ -4,6 +4,7 @@ import Register from './components/login/Register.jsx'
 import HomePage from './components/homepage/HomePage.jsx'
 import Profile from './components/profile/Profile.jsx'
 import FindDonor from './components/finddonor/finddonor.jsx'
+import Requests from './components/requests/Requests.jsx'
 
 function ProtectedRoute({ children }) {
   const isLoggedIn = typeof window !== 'undefined' && localStorage.getItem('isLoggedIn') === 'true'
@@ -41,6 +42,14 @@ function App() {
           </ProtectedRoute>
         }
       />
+          <Route
+            path="/requests"
+            element={
+              <ProtectedRoute>
+                <Requests />
+              </ProtectedRoute>
+            }
+          />
     </Routes>
   )
 }

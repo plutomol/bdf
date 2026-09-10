@@ -42,9 +42,9 @@
 }
 
 .cell { min-width: 0 }
-.cell.name { flex: 2; font-weight: 600 }
-.cell.bg { flex: 0 0 80px }
-.cell.addr { flex: 2; color: #555 }
+.cell.name { flex: 2; }
+.cell.bg { flex: 2; }
+.cell.addr { flex: 2; }
 .cell.contact { flex: 0 0 140px }
 .cell.action { flex: 0 0 100px }
 

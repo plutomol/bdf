@@ -10,7 +10,6 @@ function Register() {
     bloodGroup: '',
     address: '',
     phone: '',
-    gender: '',
   })
   const [message, setMessage] = useState('')
 
@@ -112,13 +111,6 @@ function Register() {
           onChange={handleChange}
           required
         />
-
-        <select name="gender" value={formData.gender} onChange={handleChange} required>
-          <option value="">Select Gender</option>
-          <option value="Male">Male</option>
-          <option value="Female">Female</option>
-          <option value="Other">Other</option>
-        </select>
 
         <button type="submit">Register</button>
       </form>
