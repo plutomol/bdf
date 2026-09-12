@@ -29,7 +29,7 @@ function LoginPage() {
       })
 
       const result = await response.text()
-
+console.log('PHP response:', JSON.stringify(result))
       if (response.ok && result.toLowerCase().includes('success')) {
         localStorage.setItem('isLoggedIn', 'true')
         navigate('/home')
