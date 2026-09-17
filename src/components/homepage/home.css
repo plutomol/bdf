@@ -55,13 +55,15 @@ body {
 .buttons {
   margin-top: 20px;
   display: flex;
+  flex-direction: column;
   gap: 10px;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 button {
   padding: 10px 15px;
-  width:400px;
+  width:none;
   border: none;
   border-radius: 6px;
   background: #b30000;

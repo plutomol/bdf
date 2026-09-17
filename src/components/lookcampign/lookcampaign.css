@@ -1,0 +1,47 @@
+.campaign-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 32px 20px;
+}
+
+.campaign-container h1 {
+	margin: 0 0 24px;
+	color: #bd0101;
+	text-align: center;
+}
+
+.campaign-table-wrap {
+	overflow-x: auto;
+	background: #ffffff;
+	border: 1px solid #dddddd;
+	border-radius: 6px;
+}
+
+.campaign-table {
+	width: 100%;
+	min-width: 900px;
+	border-collapse: collapse;
+}
+
+.campaign-table th,
+.campaign-table td {
+	padding: 12px 14px;
+	border-bottom: 1px solid #eeeeee;
+	text-align: left;
+	vertical-align: top;
+}
+
+.campaign-table th {
+	background: #bd0101;
+	color: #ffffff;
+	font-size: 0.85rem;
+}
+
+.campaign-table tbody tr:nth-child(even) {
+	background: #fff7f7;
+}
+
+.campaign-message {
+	color: #666666;
+	text-align: center;
+}

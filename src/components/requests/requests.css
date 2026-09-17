@@ -1,0 +1,162 @@
+.requests-container {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 48px 24px;
+	color: #1f2937;
+}
+
+.requests-heading {
+	margin-bottom: 32px;
+}
+
+.requests-eyebrow {
+	margin: 0 0 8px;
+	color: #b42318;
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.requests-heading h1 {
+	margin: 0;
+	font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.requests-sections {
+	display: grid;
+	gap: 28px;
+}
+
+.requests-section {
+	overflow: hidden;
+	border: 1px solid #e5e7eb;
+	border-radius: 8px;
+	background: #ffffff;
+	box-shadow: 0 8px 24px rgb(15 23 42 / 7%);
+}
+
+.requests-section h2 {
+	margin: 0;
+	padding: 20px 24px;
+	border-bottom: 1px solid #e5e7eb;
+	font-size: 1.25rem;
+}
+
+.requests-table-wrap {
+	overflow-x: auto;
+}
+
+.requests-table {
+	width: 100%;
+	border-collapse: collapse;
+	min-width: 650px;
+}
+
+.requests-table th,
+.requests-table td {
+	padding: 15px 24px;
+	border-bottom: 1px solid #f1f5f9;
+	text-align: left;
+	white-space: nowrap;
+}
+
+.requests-table th {
+	color: #64748b;
+	font-size: 0.78rem;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.requests-table tbody tr:last-child td {
+	border-bottom: 0;
+}
+
+.request-status {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 999px;
+	background: #f1f5f9;
+	font-size: 0.82rem;
+	font-weight: 700;
+	text-transform: capitalize;
+}
+
+.request-status.pending {
+	color: #92400e;
+	background: #fef3c7;
+}
+
+.request-status.accepted {
+	color: #166534;
+	background: #dcfce7;
+}
+
+.request-status.rejected {
+	color: #991b1b;
+	background: #fee2e2;
+}
+
+.request-actions {
+	display: flex;
+	gap: 4px;
+}
+
+.request-action {
+	min-width: 0;
+	padding: 5px 8px;
+	border: 0;
+    width:100px;
+	border-radius: 4px;
+	color: #ffffff;
+	cursor: pointer;
+	font: inherit;
+	font-size: 0.72rem;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.request-action:disabled {
+	cursor: wait;
+	opacity: 0.6;
+}
+
+.request-action.accept {
+	background: #15803d;
+}
+
+.request-action.accept:hover:not(:disabled) {
+	background: #166534;
+}
+
+.request-action.reject {
+	background: #b42318;
+}
+
+.request-action.reject:hover:not(:disabled) {
+	background: #991b1b;
+}
+
+.requests-empty,
+.requests-message {
+	margin: 0;
+	padding: 28px 24px;
+	color: #64748b;
+}
+
+.requests-message {
+	color: #b42318;
+}
+
+@media (max-width: 640px) {
+	.requests-container {
+		padding: 32px 16px;
+	}
+
+	.requests-section h2,
+	.requests-table th,
+	.requests-table td {
+		padding-left: 16px;
+		padding-right: 16px;
+	}
+}

@@ -15,6 +15,16 @@ body {
   text-align: center;
 }
 
+@media (max-width: 480px) {
+  .form-container {
+    width: calc(100% - 32px);
+    max-width: none;
+    margin: 16px auto;
+    padding: 20px 16px;
+    box-sizing: border-box;
+  }
+}
+
 h1, h2 {
   color: #bd0101;
   margin-bottom: 20px;

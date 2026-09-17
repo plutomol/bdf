@@ -1,9 +1,32 @@
-import React from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import './home.css'
 import bdfpic from '../../assets/bdfpic.jpg'
 
 function HomePage() {
+  const [userName, setUserName] = useState('')
+
+  useEffect(() => {
+    const loadUserName = async () => {
+      try {
+        const response = await fetch('http://localhost/home.php', {
+          credentials: 'include',
+        })
+        const result = await response.json()
+
+        if (!response.ok) {
+          throw new Error(result.message || 'Unable to load user name.')
+        }
+
+        setUserName(result.name || '')
+      } catch (error) {
+        console.error('Load user name error', error)
+      }
+    }
+
+    loadUserName()
+  }, [])
+
   return (
     <div className="home-page">
       <nav className="navbar">
@@ -18,10 +41,10 @@ function HomePage() {
       <div className="hero-section">
         <div className="hero-left">
           <h1>Blood Donor Finder</h1>
-          <p className="success">Login successful. You are now logged in!</p>
+          {userName && <p className="success">Hello, {userName}!</p>}
           <div className="buttons">
             <Link to="/finddonor"><button>Find Donors</button></Link>
-            <button>Look Campaigns</button>
+            <Link to="/lookcampaign"><button>Look Campaigns</button></Link>
           </div>
         </div>
 
