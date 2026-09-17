@@ -3,7 +3,7 @@ import './lookcampaign.css'
 
 const campaignEndpoint = 'http://localhost/campaign.php'
 
-function LookCampaign() {
+function Lookcampaign() {
 	const [campaigns, setCampaigns] = useState([])
 	const [message, setMessage] = useState('Loading campaigns...')
 
@@ -69,4 +69,4 @@ function LookCampaign() {
 	)
 }
 
-export default LookCampaign
+export default Lookcampaign

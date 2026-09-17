@@ -5,7 +5,7 @@ import HomePage from './components/homepage/HomePage.jsx'
 import Profile from './components/profile/Profile.jsx'
 import FindDonor from './components/finddonor/finddonor.jsx'
 import Requests from './components/requests/Requests.jsx'
-import LookCampaign from './components/lookcampign/LookCampaign.jsx'
+import LookCampaign from './components/lookcampign/Lookcampaign.jsx'
 
 function ProtectedRoute({ children }) {
   const isLoggedIn = typeof window !== 'undefined' && localStorage.getItem('isLoggedIn') === 'true'
