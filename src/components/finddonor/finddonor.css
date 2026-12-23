@@ -47,6 +47,12 @@
 .cell.contact { flex: 0 0 140px }
 .cell.action { flex: 0 0 100px }
 
+.phone-number {
+	filter: blur(4px);
+	
+}
+
+
 .small-btn {
 width: 100px;
 }

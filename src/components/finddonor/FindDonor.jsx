@@ -108,7 +108,11 @@ function FindDonor() {
 								<div className="cell name">{donorId ? `${donorId} - ${name}` : name}</div>
 								<div className="cell bg">{bg}</div>
 								<div className="cell addr">{addr}</div>
-								<div className="cell contact">{contact}</div>
+								<div className="cell contact">
+									<span className="phone-number" tabIndex={0}>
+										{contact}
+									</span>
+								</div>
 								<div className="cell action">
 									<button
 										className="small-btn"
